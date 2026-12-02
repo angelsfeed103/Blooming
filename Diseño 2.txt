@@ -1,0 +1,1586 @@
+//indexhtml
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blooming | Florería</title>
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;1,400;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style2.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     BARRA DE NAVEGACIÓN
+========================= -->
+
+<header class="header">
+
+    <div class="logo">
+        blooming<span>°</span>
+    </div>
+
+
+    <nav>
+
+        <a href="#inicio">Inicio</a>
+        <a href="#tienda">Tienda</a>
+        <a href="#ocasiones">Ocasiones</a>
+        <a href="#nosotros">Nosotros</a>
+
+    </nav>
+
+
+    <div class="header-actions">
+
+        <button class="icon-button">
+            ⌕
+        </button>
+
+        <button class="icon-button">
+            ♡
+        </button>
+
+        <button class="cart-button">
+            🛒
+            <span>0</span>
+        </button>
+
+    </div>
+
+</header>
+
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero" id="inicio">
+
+    <div class="hero-content">
+
+        <p class="eyebrow">
+            BLOOMING · FLORERÍA
+        </p>
+
+
+        <h1>
+            Flores para
+            <i>momentos</i>
+            especiales.
+        </h1>
+
+
+        <p class="hero-description">
+
+            Descubre flores, plantas y detalles
+            cuidadosamente seleccionados para
+            hacer especial cualquier momento.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <a href="#tienda" class="primary-button">
+                Comprar ahora
+            </a>
+
+            <a href="#ocasiones" class="secondary-button">
+                Explorar ocasiones →
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="hero-visual">
+
+        <div class="circle"></div>
+
+        <div class="hero-flower">
+
+            <div class="flower-symbol">
+                ✽
+            </div>
+
+            <p>
+                BLOOMING
+            </p>
+
+        </div>
+
+        <div class="floating-note">
+
+            <span>01</span>
+
+            <strong>
+                Colección
+                primavera
+            </strong>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     CATEGORÍAS
+========================= -->
+
+<section class="categories">
+
+    <div class="section-top">
+
+        <div>
+
+            <p class="eyebrow">
+                DESCUBRE
+            </p>
+
+            <h2>
+                Explora nuestra tienda
+            </h2>
+
+        </div>
+
+        <p>
+            Encuentra flores y productos
+            para cada ocasión.
+        </p>
+
+    </div>
+
+
+    <div class="category-buttons">
+
+        <button class="category active">
+            Flores
+        </button>
+
+        <button class="category">
+            Jardinería
+        </button>
+
+        <button class="category">
+            Complementos
+        </button>
+
+        <button class="category">
+            Ocasiones
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     PRODUCTOS
+========================= -->
+
+<section class="products" id="tienda">
+
+    <div class="products-heading">
+
+        <div>
+
+            <p class="eyebrow">
+                NUESTRA SELECCIÓN
+            </p>
+
+            <h2>
+                Productos destacados
+            </h2>
+
+        </div>
+
+        <a href="#">
+            Ver todos →
+        </a>
+
+    </div>
+
+
+
+    <div class="product-grid">
+
+
+        <!-- PRODUCTO 1 -->
+
+        <article class="product-card">
+
+            <div class="product-image image-one">
+
+                <span>
+                    ✿
+                </span>
+
+                <button class="heart">
+                    ♡
+                </button>
+
+            </div>
+
+
+            <div class="product-info">
+
+                <p>
+                    Flores
+                </p>
+
+                <h3>
+                    Rosas de jardín
+                </h3>
+
+                <div class="product-bottom">
+
+                    <strong>
+                        $350 MXN
+                    </strong>
+
+                    <button>
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- PRODUCTO 2 -->
+
+        <article class="product-card">
+
+            <div class="product-image image-two">
+
+                <span>
+                    ❀
+                </span>
+
+                <button class="heart">
+                    ♡
+                </button>
+
+            </div>
+
+
+            <div class="product-info">
+
+                <p>
+                    Flores
+                </p>
+
+                <h3>
+                    Tulipanes
+                </h3>
+
+                <div class="product-bottom">
+
+                    <strong>
+                        $420 MXN
+                    </strong>
+
+                    <button>
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- PRODUCTO 3 -->
+
+        <article class="product-card">
+
+            <div class="product-image image-three">
+
+                <span>
+                    ✽
+                </span>
+
+                <button class="heart">
+                    ♡
+                </button>
+
+            </div>
+
+
+            <div class="product-info">
+
+                <p>
+                    Jardinería
+                </p>
+
+                <h3>
+                    Maceta artesanal
+                </h3>
+
+                <div class="product-bottom">
+
+                    <strong>
+                        $280 MXN
+                    </strong>
+
+                    <button>
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- PRODUCTO 4 -->
+
+        <article class="product-card">
+
+            <div class="product-image image-four">
+
+                <span>
+                    ❋
+                </span>
+
+                <button class="heart">
+                    ♡
+                </button>
+
+            </div>
+
+
+            <div class="product-info">
+
+                <p>
+                    Complementos
+                </p>
+
+                <h3>
+                    Vela aromática
+                </h3>
+
+                <div class="product-bottom">
+
+                    <strong>
+                        $190 MXN
+                    </strong>
+
+                    <button>
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     OCASIONES
+========================= -->
+
+<section class="occasions" id="ocasiones">
+
+
+    <div class="occasion-title">
+
+        <p class="eyebrow">
+            ENCUENTRA EL DETALLE
+        </p>
+
+        <h2>
+            ¿Para qué ocasión
+            estás buscando?
+        </h2>
+
+    </div>
+
+
+    <div class="occasion-grid">
+
+
+        <a href="#" class="occasion">
+
+            <span>
+                01
+            </span>
+
+            <strong>
+                Amor
+            </strong>
+
+            <small>
+                →
+            </small>
+
+        </a>
+
+
+        <a href="#" class="occasion">
+
+            <span>
+                02
+            </span>
+
+            <strong>
+                Cumpleaños
+            </strong>
+
+            <small>
+                →
+            </small>
+
+        </a>
+
+
+        <a href="#" class="occasion">
+
+            <span>
+                03
+            </span>
+
+            <strong>
+                Agradecimiento
+            </strong>
+
+            <small>
+                →
+            </small>
+
+        </a>
+
+
+        <a href="#" class="occasion">
+
+            <span>
+                04
+            </span>
+
+            <strong>
+                Celebración
+            </strong>
+
+            <small>
+                →
+            </small>
+
+        </a>
+
+
+        <a href="#" class="occasion">
+
+            <span>
+                05
+            </span>
+
+            <strong>
+                San Valentín
+            </strong>
+
+            <small>
+                →
+            </small>
+
+        </a>
+
+
+        <a href="#" class="occasion">
+
+            <span>
+                06
+            </span>
+
+            <strong>
+                Solo porque sí
+            </strong>
+
+            <small>
+                →
+            </small>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     FRASE
+========================= -->
+
+<section class="quote" id="nosotros">
+
+    <p>
+        "Cada flor cuenta
+        una historia."
+    </p>
+
+    <span>
+        — BLOOMING
+    </span>
+
+</section>
+
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <div class="footer-logo">
+        blooming°
+    </div>
+
+
+    <div class="footer-columns">
+
+        <div>
+
+            <h4>
+                Blooming
+            </h4>
+
+            <a href="#">
+                Nosotros
+            </a>
+
+            <a href="#">
+                Sucursales
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h4>
+                Ayuda
+            </h4>
+
+            <a href="#">
+                Contacto
+            </a>
+
+            <a href="#">
+                Preguntas frecuentes
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h4>
+                Síguenos
+            </h4>
+
+            <a href="#">
+                Instagram
+            </a>
+
+            <a href="#">
+                Facebook
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 Blooming · Flores y jardinería
+
+    </div>
+
+</footer>
+
+
+<script src="script2.js"></script>
+
+</body>
+
+</html>
+
+///////////////////////
+
+style2.css
+
+/* =========================
+   CONFIGURACIÓN
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #faf8f3;
+    color: #273229;
+    font-family: "DM Sans", sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    height: 78px;
+
+    padding: 0 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #faf8f3;
+
+    border-bottom: 1px solid #e7e2d8;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 100;
+}
+
+
+.logo {
+    font-family: "Playfair Display", serif;
+
+    font-size: 30px;
+
+    font-style: italic;
+
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #b87978;
+}
+
+
+nav {
+    display: flex;
+    gap: 38px;
+}
+
+
+nav a {
+    font-size: 13px;
+
+    color: #5e675e;
+
+    transition: .3s;
+}
+
+
+nav a:hover {
+    color: #b87978;
+}
+
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.icon-button,
+.cart-button {
+    border: none;
+
+    background: transparent;
+
+    font-size: 20px;
+
+    color: #303930;
+}
+
+
+.cart-button {
+    position: relative;
+}
+
+
+.cart-button span {
+    position: absolute;
+
+    top: -7px;
+    right: -8px;
+
+    width: 16px;
+    height: 16px;
+
+    border-radius: 50%;
+
+    background: #b87978;
+
+    color: white;
+
+    font-size: 9px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 650px;
+
+    padding: 80px 9%;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: 70px;
+}
+
+
+.eyebrow {
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    color: #8b948a;
+
+    margin-bottom: 18px;
+}
+
+
+.hero h1 {
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(55px, 6vw, 88px);
+
+    font-weight: 400;
+
+    line-height: .98;
+
+    max-width: 650px;
+}
+
+
+.hero h1 i {
+    color: #b87978;
+
+    font-weight: 400;
+}
+
+
+.hero-description {
+    max-width: 470px;
+
+    margin-top: 30px;
+
+    color: #737a72;
+
+    line-height: 1.8;
+
+    font-size: 14px;
+}
+
+
+.hero-buttons {
+    margin-top: 35px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+}
+
+
+.primary-button {
+    background: #304337;
+
+    color: white;
+
+    padding: 16px 29px;
+
+    font-size: 12px;
+
+    transition: .3s;
+}
+
+
+.primary-button:hover {
+    background: #1e3025;
+}
+
+
+.secondary-button {
+    font-size: 12px;
+
+    color: #555d55;
+
+    border-bottom: 1px solid #8c948c;
+
+    padding-bottom: 4px;
+}
+
+
+
+/* =========================
+   HERO VISUAL
+========================= */
+
+.hero-visual {
+    height: 500px;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+
+.circle {
+    width: 400px;
+
+    height: 400px;
+
+    border-radius: 50%;
+
+    background: #e5ddd2;
+
+    position: absolute;
+}
+
+
+.hero-flower {
+    width: 320px;
+
+    height: 420px;
+
+    background: #d8bfc0;
+
+    position: relative;
+
+    z-index: 2;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    transform: rotate(3deg);
+
+    box-shadow: 20px 20px 0 #304337;
+}
+
+
+.flower-symbol {
+    font-size: 150px;
+
+    color: #f4eee8;
+}
+
+
+.hero-flower p {
+    letter-spacing: 6px;
+
+    font-size: 11px;
+
+    color: #f4eee8;
+}
+
+
+.floating-note {
+    position: absolute;
+
+    z-index: 3;
+
+    bottom: 45px;
+
+    left: 20px;
+
+    width: 150px;
+
+    padding: 18px;
+
+    background: #faf8f3;
+
+    border: 1px solid #e1dbd0;
+
+    box-shadow: 5px 5px 20px rgba(0,0,0,.06);
+}
+
+
+.floating-note span {
+    font-size: 9px;
+
+    color: #b87978;
+}
+
+
+.floating-note strong {
+    display: block;
+
+    margin-top: 7px;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 18px;
+
+    font-weight: 400;
+}
+
+
+
+/* =========================
+   CATEGORÍAS
+========================= */
+
+.categories {
+    padding: 80px 9% 40px;
+}
+
+
+.section-top {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: end;
+}
+
+
+.section-top h2,
+.products-heading h2 {
+    font-family: "Playfair Display", serif;
+
+    font-size: 48px;
+
+    font-weight: 400;
+}
+
+
+.section-top > p {
+    max-width: 300px;
+
+    color: #737a72;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+
+.category-buttons {
+    margin-top: 40px;
+
+    display: flex;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+}
+
+
+.category {
+    border: 1px solid #d9d3c9;
+
+    background: transparent;
+
+    padding: 12px 24px;
+
+    border-radius: 50px;
+
+    color: #626b62;
+
+    font-size: 12px;
+
+    transition: .3s;
+}
+
+
+.category:hover,
+.category.active {
+    background: #304337;
+
+    border-color: #304337;
+
+    color: white;
+}
+
+
+
+/* =========================
+   PRODUCTOS
+========================= */
+
+.products {
+    padding: 80px 9%;
+}
+
+
+.products-heading {
+    display: flex;
+
+    align-items: end;
+
+    justify-content: space-between;
+
+    margin-bottom: 40px;
+}
+
+
+.products-heading > a {
+    font-size: 12px;
+
+    border-bottom: 1px solid #879087;
+
+    padding-bottom: 4px;
+}
+
+
+.product-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+
+.product-card {
+    transition: .3s;
+}
+
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+
+.product-image {
+    height: 330px;
+
+    position: relative;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 100px;
+}
+
+
+.image-one {
+    background: #e8d8d3;
+
+    color: #a46e6d;
+}
+
+
+.image-two {
+    background: #e0e6d9;
+
+    color: #718269;
+}
+
+
+.image-three {
+    background: #e6dfd2;
+
+    color: #9d896a;
+}
+
+
+.image-four {
+    background: #d9e0db;
+
+    color: #536b5a;
+}
+
+
+.heart {
+    position: absolute;
+
+    top: 15px;
+    right: 15px;
+
+    width: 35px;
+    height: 35px;
+
+    border-radius: 50%;
+
+    border: none;
+
+    background: rgba(255,255,255,.8);
+
+    font-size: 18px;
+}
+
+
+.product-info {
+    padding-top: 18px;
+}
+
+
+.product-info > p {
+    color: #9a9e97;
+
+    font-size: 10px;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+}
+
+
+.product-info h3 {
+    font-family: "Playfair Display", serif;
+
+    font-size: 21px;
+
+    font-weight: 400;
+
+    margin-top: 5px;
+}
+
+
+.product-bottom {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-top: 12px;
+}
+
+
+.product-bottom strong {
+    font-size: 13px;
+
+    font-weight: 500;
+}
+
+
+.product-bottom button {
+    width: 32px;
+    height: 32px;
+
+    border: 1px solid #d5d0c7;
+
+    background: transparent;
+
+    border-radius: 50%;
+
+    font-size: 18px;
+}
+
+
+
+/* =========================
+   OCASIONES
+========================= */
+
+.occasions {
+    margin-top: 80px;
+
+    padding: 100px 9%;
+
+    background: #304337;
+
+    color: white;
+
+    display: grid;
+
+    grid-template-columns: .8fr 1.2fr;
+
+    gap: 100px;
+}
+
+
+.occasions .eyebrow {
+    color: #aeb8ae;
+}
+
+
+.occasion-title h2 {
+    font-family: "Playfair Display", serif;
+
+    font-weight: 400;
+
+    font-size: 55px;
+
+    line-height: 1.1;
+}
+
+
+.occasion-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+}
+
+
+.occasion {
+    min-height: 120px;
+
+    padding: 25px;
+
+    border-top: 1px solid #536558;
+
+    display: grid;
+
+    grid-template-columns: 35px 1fr 20px;
+
+    align-items: center;
+
+    transition: .3s;
+}
+
+
+.occasion:hover {
+    background: #3a4d40;
+}
+
+
+.occasion span {
+    font-size: 10px;
+
+    color: #aab5aa;
+}
+
+
+.occasion strong {
+    font-family: "Playfair Display", serif;
+
+    font-size: 22px;
+
+    font-weight: 400;
+}
+
+
+.occasion small {
+    font-size: 15px;
+
+    color: #c5cec4;
+}
+
+
+
+/* =========================
+   FRASE
+========================= */
+
+.quote {
+    padding: 130px 10%;
+
+    text-align: center;
+}
+
+
+.quote p {
+    font-family: "Playfair Display", serif;
+
+    font-style: italic;
+
+    font-size: clamp(40px, 5vw, 70px);
+
+    color: #304337;
+}
+
+
+.quote span {
+    display: block;
+
+    margin-top: 25px;
+
+    font-size: 10px;
+
+    letter-spacing: 4px;
+
+    color: #a09b91;
+}
+
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 70px 9% 25px;
+
+    background: #ece8df;
+
+    color: #394339;
+}
+
+
+.footer-logo {
+    font-family: "Playfair Display", serif;
+
+    font-style: italic;
+
+    font-size: 38px;
+}
+
+
+.footer-columns {
+    margin-top: 50px;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    max-width: 700px;
+
+    gap: 50px;
+}
+
+
+.footer-columns h4 {
+    font-size: 12px;
+
+    margin-bottom: 15px;
+}
+
+
+.footer-columns a {
+    display: block;
+
+    margin-bottom: 9px;
+
+    font-size: 12px;
+
+    color: #747b73;
+}
+
+
+.copyright {
+    border-top: 1px solid #d8d3ca;
+
+    margin-top: 60px;
+
+    padding-top: 20px;
+
+    color: #99968e;
+
+    font-size: 10px;
+}
+
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    nav {
+        display: none;
+    }
+
+
+    .hero {
+        grid-template-columns: 1fr;
+
+        padding-top: 60px;
+    }
+
+
+    .hero-visual {
+        margin-top: 30px;
+    }
+
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    .occasions {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 0 5%;
+    }
+
+
+    .hero,
+    .categories,
+    .products,
+    .occasions {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+
+    .hero-flower {
+        width: 260px;
+    }
+
+
+    .circle {
+        width: 300px;
+        height: 300px;
+    }
+
+
+    .section-top,
+    .products-heading {
+        display: block;
+    }
+
+
+    .section-top > p {
+        margin-top: 15px;
+    }
+
+
+    .products-heading > a {
+        display: inline-block;
+
+        margin-top: 15px;
+    }
+
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .occasion-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .footer-columns {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+////////////////////////////
+
+script2.js
+
+const botonesCategoria = document.querySelectorAll(".category");
+
+botonesCategoria.forEach(function(boton) {
+
+    boton.addEventListener("click", function() {
+
+        botonesCategoria.forEach(function(b) {
+            b.classList.remove("active");
+        });
+
+        boton.classList.add("active");
+
+    });
+
+});
+
+
+const botonesCarrito = document.querySelectorAll(".product-bottom button");
+
+let cantidadCarrito = 0;
+
+const contador = document.querySelector(".cart-button span");
+
+
+botonesCarrito.forEach(function(boton) {
+
+    boton.addEventListener("click", function() {
+
+        cantidadCarrito++;
+
+        contador.textContent = cantidadCarrito;
+
+    });
+
+});

@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blooming | Florería</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <span>Blooming</span>
+        </div>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#flores">Flores</a>
+            <a href="#ocasiones">Ocasiones</a>
+            <a href="#nosotros">Nosotros</a>
+        </nav>
+
+        <div class="nav-icons">
+            <button onclick="mostrarBusqueda()">⌕</button>
+            <button onclick="mostrarCarrito()">🛒</button>
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-text">
+
+                <p class="small-title">FLORERÍA · TIJUANA</p>
+
+                <h1>
+                    Flores que
+                    <em>hablan</em>
+                    por ti.
+                </h1>
+
+                <p class="description">
+                    Creamos arreglos florales cuidadosamente diseñados
+                    para convertir cada momento en un recuerdo especial.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#flores" class="btn-primary">
+                        Ver colección
+                    </a>
+
+                    <a href="#ocasiones" class="btn-secondary">
+                        Explorar ocasiones →
+                    </a>
+                </div>
+
+            </div>
+
+
+            <div class="hero-image">
+
+                <div class="flower-decoration">✿</div>
+
+                <div class="flower-card">
+
+                    <div class="flower-placeholder">
+                        <span>✽</span>
+                    </div>
+
+                    <div class="flower-caption">
+                        <span>COLECCIÓN</span>
+                        <strong>Primavera</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORÍAS -->
+        <section class="categories" id="flores">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="small-title">DESCUBRE</p>
+
+                    <h2>
+                        Nuestra colección
+                    </h2>
+                </div>
+
+                <p>
+                    Seleccionamos flores y detalles para
+                    cada ocasión.
+                </p>
+
+            </div>
+
+
+            <div class="category-grid">
+
+                <article class="category-card">
+
+                    <div class="category-image rose">
+                        ✽
+                    </div>
+
+                    <div class="category-info">
+                        <h3>Flores</h3>
+                        <p>Flores frescas y naturales</p>
+                        <a href="#">Explorar →</a>
+                    </div>
+
+                </article>
+
+
+                <article class="category-card">
+
+                    <div class="category-image bouquet">
+                        ❀
+                    </div>
+
+                    <div class="category-info">
+                        <h3>Arreglos</h3>
+                        <p>Diseños creados a mano</p>
+                        <a href="#">Explorar →</a>
+                    </div>
+
+                </article>
+
+
+                <article class="category-card">
+
+                    <div class="category-image gifts">
+                        ♡
+                    </div>
+
+                    <div class="category-info">
+                        <h3>Complementos</h3>
+                        <p>Pequeños detalles para regalar</p>
+                        <a href="#">Explorar →</a>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- OCASIONES -->
+        <section class="occasions" id="ocasiones">
+
+            <div class="occasion-content">
+
+                <p class="small-title">PARA CADA MOMENTO</p>
+
+                <h2>
+                    Hay flores para
+                    <em>todo.</em>
+                </h2>
+
+                <p>
+                    Desde celebrar una fecha especial hasta
+                    simplemente decir "estoy pensando en ti".
+                </p>
+
+                <a href="#" class="btn-primary">
+                    Ver ocasiones
+                </a>
+
+            </div>
+
+
+            <div class="occasion-list">
+
+                <div class="occasion-item">
+                    <span>01</span>
+                    <p>Amor</p>
+                    <strong>♡</strong>
+                </div>
+
+                <div class="occasion-item">
+                    <span>02</span>
+                    <p>Cumpleaños</p>
+                    <strong>✿</strong>
+                </div>
+
+                <div class="occasion-item">
+                    <span>03</span>
+                    <p>Agradecimiento</p>
+                    <strong>❀</strong>
+                </div>
+
+                <div class="occasion-item">
+                    <span>04</span>
+                    <p>Solo porque sí</p>
+                    <strong>✧</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- NOSOTROS -->
+        <section class="about" id="nosotros">
+
+            <div class="about-decoration">
+                BLOOMING
+            </div>
+
+            <div class="about-text">
+
+                <p class="small-title">SOBRE NOSOTROS</p>
+
+                <h2>
+                    Hecho con flores,
+                    <em>hecho con cariño.</em>
+                </h2>
+
+                <p>
+                    En Blooming creemos que una flor puede decir
+                    aquello que a veces las palabras no pueden.
+                    Por eso cada arreglo es preparado con cuidado,
+                    creatividad y atención a los pequeños detalles.
+                </p>
+
+                <a href="#" class="text-link">
+                    Conoce nuestra historia →
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-logo">
+            Blooming
+        </div>
+
+        <p>
+            Flores para hacer florecer momentos.
+        </p>
+
+        <div class="footer-links">
+            <a href="#">Instagram</a>
+            <a href="#">Contacto</a>
+            <a href="#">Sucursales</a>
+        </div>
+
+        <small>
+            © 2026 Blooming. Todos los derechos reservados.
+        </small>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+////////////////////////
+
+/* =========================
+   CONFIGURACIÓN GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fffdfb;
+    color: #30352f;
+    font-family: "DM Sans", sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    height: 82px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: rgba(255, 253, 251, 0.95);
+    border-bottom: 1px solid #eee9e2;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: "Playfair Display", serif;
+    font-size: 29px;
+    font-style: italic;
+}
+
+.logo span::after {
+    content: "✿";
+    font-family: sans-serif;
+    font-size: 12px;
+    margin-left: 5px;
+    vertical-align: top;
+}
+
+nav {
+    display: flex;
+    gap: 38px;
+}
+
+nav a {
+    font-size: 14px;
+    color: #555b51;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #7c8b73;
+}
+
+.nav-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-icons button {
+    border: none;
+    background: transparent;
+    font-size: 21px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   TEXTOS
+========================= */
+
+.small-title {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #8a9581;
+    margin-bottom: 20px;
+}
+
+h1,
+h2 {
+    font-family: "Playfair Display", serif;
+    font-weight: 400;
+}
+
+h1 {
+    font-size: clamp(50px, 6vw, 88px);
+    line-height: 0.98;
+    max-width: 700px;
+}
+
+h1 em,
+h2 em {
+    font-style: italic;
+    color: #7c8b73;
+}
+
+h2 {
+    font-size: 50px;
+    line-height: 1.1;
+}
+
+.description {
+    margin-top: 28px;
+    max-width: 490px;
+    line-height: 1.8;
+    color: #74776f;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: calc(100vh - 82px);
+
+    padding: 80px 8%;
+
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    align-items: center;
+
+    gap: 80px;
+}
+
+.hero-buttons {
+    margin-top: 35px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: #75836d;
+    color: white;
+
+    padding: 15px 28px;
+
+    font-size: 13px;
+    letter-spacing: 0.5px;
+
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #5f6c58;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    font-size: 13px;
+    color: #555b51;
+}
+
+.hero-image {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.flower-card {
+    width: min(430px, 100%);
+    background: #eee8df;
+    padding: 18px;
+    transform: rotate(2deg);
+}
+
+.flower-placeholder {
+    height: 470px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(circle at 50% 40%, #d9bfc0 0 7%, transparent 8%),
+        radial-gradient(circle at 40% 35%, #b9c5ae 0 9%, transparent 10%),
+        radial-gradient(circle at 60% 55%, #d8c7a9 0 10%, transparent 11%),
+        #e7ddd2;
+
+    font-size: 90px;
+    color: white;
+}
+
+.flower-caption {
+    padding: 18px 5px 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.flower-caption span {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #8a8c83;
+}
+
+.flower-caption strong {
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    font-style: italic;
+}
+
+.flower-decoration {
+    position: absolute;
+    left: 5%;
+    bottom: 2%;
+    font-size: 55px;
+    color: #a7b29d;
+}
+
+
+/* =========================
+   CATEGORÍAS
+========================= */
+
+.categories {
+    padding: 120px 8%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 55px;
+}
+
+.section-heading > p {
+    width: 300px;
+    color: #777b73;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.category-card {
+    background: #f5f1eb;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+}
+
+.category-image {
+    height: 350px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 100px;
+}
+
+.rose {
+    background: #eee2df;
+    color: #a98582;
+}
+
+.bouquet {
+    background: #e3e7dc;
+    color: #7d8c70;
+}
+
+.gifts {
+    background: #ebe5d9;
+    color: #9b8c71;
+}
+
+.category-info {
+    padding: 25px;
+}
+
+.category-info h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.category-info p {
+    margin: 7px 0 20px;
+    color: #777;
+    font-size: 13px;
+}
+
+.category-info a {
+    font-size: 12px;
+}
+
+
+/* =========================
+   OCASIONES
+========================= */
+
+.occasions {
+    background: #e8ede4;
+
+    padding: 120px 12%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+}
+
+.occasion-content h2 {
+    font-size: 60px;
+    max-width: 450px;
+}
+
+.occasion-content > p:not(.small-title) {
+    margin: 25px 0 35px;
+    max-width: 420px;
+    color: #6e756a;
+    line-height: 1.8;
+}
+
+.occasion-list {
+    border-top: 1px solid #cbd1c5;
+}
+
+.occasion-item {
+    display: grid;
+    grid-template-columns: 50px 1fr 30px;
+
+    align-items: center;
+
+    padding: 25px 0;
+
+    border-bottom: 1px solid #cbd1c5;
+}
+
+.occasion-item span {
+    font-size: 11px;
+    color: #899282;
+}
+
+.occasion-item p {
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+}
+
+.occasion-item strong {
+    font-size: 18px;
+    font-weight: normal;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about {
+    min-height: 600px;
+
+    padding: 130px 12%;
+
+    display: grid;
+    grid-template-columns: 0.7fr 1fr;
+    align-items: center;
+
+    gap: 100px;
+}
+
+.about-decoration {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(50px, 7vw, 100px);
+    font-style: italic;
+
+    color: #eee9e1;
+
+    transform: rotate(-8deg);
+}
+
+.about-text {
+    max-width: 600px;
+}
+
+.about-text h2 {
+    font-size: 55px;
+}
+
+.about-text > p:not(.small-title) {
+    margin: 25px 0;
+    color: #73766f;
+    line-height: 1.9;
+}
+
+.text-link {
+    font-size: 13px;
+    border-bottom: 1px solid #75836d;
+    padding-bottom: 5px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 70px 8% 30px;
+    background: #30352f;
+    color: white;
+    text-align: center;
+}
+
+.footer-logo {
+    font-family: "Playfair Display", serif;
+    font-size: 40px;
+    font-style: italic;
+}
+
+footer > p {
+    margin: 12px 0 30px;
+    color: #c6c9c2;
+    font-size: 13px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.footer-links a {
+    font-size: 12px;
+    color: #d8dbd4;
+}
+
+footer small {
+    color: #8d9289;
+    font-size: 10px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 850px) {
+
+    nav {
+        display: none;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 60px;
+    }
+
+    .hero-image {
+        margin-top: 30px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        display: block;
+    }
+
+    .section-heading > p {
+        margin-top: 20px;
+    }
+
+    .occasions {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .about-decoration {
+        display: none;
+    }
+}
+
+////////////////////////
+
+function mostrarBusqueda() {
+    alert("Aquí podrás buscar flores, arreglos y complementos.");
+}
+
+function mostrarCarrito() {
+    alert("Tu carrito está vacío.");
+}
